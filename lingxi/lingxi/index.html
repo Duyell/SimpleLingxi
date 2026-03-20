@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./css/index.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <!-- Markdown解析库 -->
+        <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+        <!-- 代码高亮库 -->
+        <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/styles/atom-one-dark.min.css">
+        <!-- 优化Markdown样式 -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5.5.1/github-markdown.min.css">
+        <title>简易灵犀</title>
+    </head>
+    <body>
+        <header class="page-header">
+            <h1>嗨，我是灵犀</h1>
+            <h2>我能帮你什么吗？</h2>
+        </header>
+        
+        <main>
+            <!-- 首页卡片区 -->
+            <div class="home-section">
+                <ul class="card-flex">
+                    <li class="card" data-prompt="我是一名前端开发初学者，如何提升相关技能？">
+                        <p>我是一名前端开发初学者，如何提升相关技能？</p>
+                        <i class="fa-solid fa-pen card-icon icon-pen"></i>
+                    </li>
+                    <li class="card" data-prompt="有哪些平价又新颖的生日礼物适合送朋友。">
+                        <p>有哪些平价又新颖的生日礼物适合送朋友。</p>
+                        <i class="fa-solid fa-lightbulb card-icon icon-lightbulb"></i>
+                    </li>
+                    <li class="card" data-prompt="准备在家里办一个大型家庭聚会，帮我计划。">
+                        <p>准备在家里办一个大型家庭聚会，帮我计划。</p>
+                        <i class="fa-solid fa-magnifying-glass card-icon icon-magnifying-glass"></i>
+                    </li>
+                    <li class="card" data-prompt="带小朋友去野餐，有什么好玩的活动建议吗？">
+                        <p>带小朋友去野餐，有什么好玩的活动建议吗？</p>
+                        <i class="fa-solid fa-children card-icon icon-children"></i>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 对话区域 -->
+            <div class="chat-container" style="display: none;">
+                <div class="chat-messages"></div>
+                <!-- 停止生成按钮（AI响应时显示） -->
+                <button class="stop-btn" style="display: none;">
+                    <i class="fa-solid fa-stop"></i> 停止生成
+                </button>
+                <button class="clear-chat-btn" style="display: none;">
+                    <i class="fa-solid fa-trash-can"></i> 清除对话
+                </button>
+            </div>
+
+            <!-- 输入栏区域 -->
+            <article class="input-container">
+                <section class="input-wrapper">
+                    <textarea type="text" class="user-input" placeholder="有问题尽管问我"></textarea>
+                    <i class="fa-solid fa-link upload-icon"></i>
+                    <div class="preview-container" style="display: none;">
+                        <img class="preview-img" src="" alt="预览">
+                        <span class="preview-close"></span>
+                    </div>
+                    
+                    <input type="file" id="file-upload" class="file-upload" style="display: none;" accept="image/*,text/*,pdf/*">
+                    
+                </section>
+                <button class="icon-btn fa-solid fa-paper-plane send-icon" ></button>
+                <button class="icon-btn fa-solid fa-sun sun-icon"></button>
+                <button class="icon-btn fa-solid fa-trash clear-icon"></button>
+            </article>
+        </main>
+
+        <footer class="page-footer">
+            <p>内容由AI大模型生成,请仔细甄别</p> 
+        </footer>
+
+        <script src="./js/index.js"></script>
+    </body>
+
+</html>
